@@ -1,0 +1,11 @@
+[
+  {
+    "FirstName": "Raygien",
+    "LastName": "Saladaga",
+    "Course": "BSIT",
+    "Birthdate": "2026-04-15T13:20:23.4256723+08:00",
+    "Address": "Punta Princesa ",
+    "Gender": "Female",
+    "Year": "1st Year"
+  }
+]

@@ -1,0 +1,17 @@
+﻿using System;
+
+namespace RaygienExam41026
+{
+    public class RaygienExam41026
+    {
+        public string FirstName { get; set; } = "";
+        public string LastName { get; set; } = "";
+        public string Address { get; set; } = "";
+        public string Gender { get; set; } = "";
+        public DateTime Birthdate { get; set; }
+        public string Course { get; set; } = "";
+        public string Year { get; set; } = "";
+        public string ImageLocation { get; set; } = "";   // original file path
+        public byte[] ImageData { get; set; } = Array.Empty<byte>();  // image as bytes
+    }
+}
